@@ -15,4 +15,4 @@ Pencarian memanfaatkan fungsi heuristik untuk mengevaluasi bobot langkah:
 ## Cara Kerja Algoritma
 1. `get_neighbors()`: Mencari semua kemungkinan perpindahan cakram yang valid.
 2. `best_first_search_sederhana()`: Menelusuri jalur terbaik menggunakan `heapq` berdasarkan nilai heuristik terkecil.
-3. Menampilkan urutan langkah dari `Start` hingga `Finish` secara otomatis.
+3. Menampilkan urutan langkah dari `Start` hingga `Finish` secara otomatis..
